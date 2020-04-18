@@ -21,5 +21,5 @@ In a hex editor, this is what you may see
 `0x00` - HIBYTE: Type, LOBYTE: Type of type<sub>lol</sub><br/>
 For a list of objects and types, see [[Objects]]<br/>
 `0x01` - Properties<br/>
-`0x02-0x07` - Unused yet
-`0x08-0x0F` - 32 bit Position POINT
+`0x02-0x07` - Unused yet<br/>
+`0x08-0x0F` - 32 bit Position POINT<br/>
