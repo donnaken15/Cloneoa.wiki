@@ -35,6 +35,7 @@ Items:
 - 2 - Heart
 - 3 - Star
 - 4 - Life
+
 Entities:
 - 0 - Moo
 - 1 - Flying Moo
@@ -43,6 +44,7 @@ Entities:
 - 4 - Copter
 - 5 - Spiky Moo
 - 6 - Enemy Bomb
+
 Tile Types:
 - 0 - Air
 - 1 - Ground
