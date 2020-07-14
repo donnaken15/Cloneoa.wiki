@@ -27,3 +27,25 @@ For a list of objects and types, see [[Objects]]<br/>
 `0x01` - Properties<br/>
 `0x02-0x03` - Unused yet<br/>
 `0x04-0x07` - 16 bit Position POINT<br/>
+
+## Object List
+Items:
+- 0 - Gem
+- 1 - Diamond
+- 2 - Heart
+- 3 - Star
+- 4 - Life
+Entities:
+- 0 - Moo
+- 1 - Flying Moo
+- 2 - Box
+- 3 - Floating Ball
+- 4 - Copter
+- 5 - Spiky Moo
+- 6 - Enemy Bomb
+Tile Types:
+- 0 - Air
+- 1 - Ground
+- 2 - Foreground / Noncollidable
+- ? - Spike / Damage
+- ? - Turbulance
