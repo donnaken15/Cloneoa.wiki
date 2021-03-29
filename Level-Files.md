@@ -15,7 +15,7 @@ In a hex editor, this is what you may see
 ## Header (0x10)
 `0x00-0x01` - Magic number, 0xAC1E (AKLE<sub>i tried</sub>)<br/>
 `0x02-0x03` - File version<br/>
-`0x04` - Level type<br/>
+`0x04` - Level type (2 bits), Compression flag (2 bits)<br/>
 `0x05` - Music and theme ID<br/>
 `0x06-0x07` - Unused<br/>
 `0x08-0x0B` - 16 bit Level SIZE<br/>
@@ -27,27 +27,3 @@ For a list of objects and types, see [[Objects]]<br/>
 `0x01` - Properties<br/>
 `0x02-0x03` - Unused yet<br/>
 `0x04-0x07` - 16 bit Position POINT<br/>
-
-## Object List
-Items:
-- 0 - Gem
-- 1 - Diamond
-- 2 - Heart
-- 3 - Star
-- 4 - Life
-
-Entities:
-- 0 - Moo
-- 1 - Flying Moo
-- 2 - Box
-- 3 - Floating Ball
-- 4 - Copter
-- 5 - Spiky Moo
-- 6 - Enemy Bomb
-
-Tile Types:
-- 0 - Air
-- 1 - Ground
-- 2 - Foreground / Noncollidable
-- ? - Spike / Damage
-- ? - Turbulance
