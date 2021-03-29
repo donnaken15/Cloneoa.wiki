@@ -13,7 +13,7 @@ In a hex editor, this is what you may see
 ```
 
 ## Header (0x10)
-`0x00-0x01` - Magic number (AKLE<sub>i tried</sub>)<br/>
+`0x00-0x01` - Magic number, 0xAC1E (AKLE<sub>i tried</sub>)<br/>
 `0x02-0x03` - File version<br/>
 `0x04` - Level type<br/>
 `0x05` - Music and theme ID<br/>
