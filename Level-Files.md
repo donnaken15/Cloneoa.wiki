@@ -21,6 +21,11 @@ In a hex editor, this is what you may see
 `0x08-0x0B` - 16 bit Level SIZE<br/>
 `0x0C-0x0F` - 16 bit Player position POINT<br/>
 
+## World
+
+Each tile is one byte. The game reads (W*H, or (*0x08)*(*0x0A)) amount of tiles from the file and then aligns to 16 bytes.
+Tile IDs beyond 0xA0 have special purposes, such as designating tiles as non-colliding/background tiles, spikes, etc.
+
 ## Objects
 `0x00` - HIBYTE: Type, LOBYTE: Type of type<sub>lol</sub><br/>
 For a list of objects and types, see [[Objects]]<br/>
